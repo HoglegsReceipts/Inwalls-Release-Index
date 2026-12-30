@@ -1,8 +1,10 @@
 # Research Case 001 · Release review
 
-**Version 1.0 · Publication date December 30, 2026 · Source reference CASE-009**
+**Version 1.1 · Publication date December 30, 2026 · Source reference CASE-009**
 
 This case documents message integrity and accessibility in one consumer app session. Its scope is limited to the author's own interactions. The [Inwalls publication policy](../../PUBLICATION-POLICY.md) lists the official rules used for review.
+
+**Version 1.1 update.** The researcher reports six additional recordings made at different times. They remain private and are excluded from the analysis. This update clarifies the evidence selection. The public video, captions, four comparison images and findings are unchanged.
 
 | Review point | Treatment |
 |---|---|

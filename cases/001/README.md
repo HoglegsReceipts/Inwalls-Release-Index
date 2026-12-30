@@ -11,6 +11,12 @@ This was the second of two comparisons in a 90-second recording. In both, the op
 
 The clearest comparison starts at **00:51**. Listen for the description of the Copy button, then compare it with the opening in Notes at **01:06**. The player verifies the redacted MP4 before enabling playback and download.
 
+## Why we published one recording
+
+We chose this 90-second recording because it shows two comparisons in one continuous sequence. You can see the reply on screen, hear what Grok reads aloud, and check what lands in Notes. In the second comparison, Grok describes the very mismatch you’re watching.
+
+Steven Townley recorded six other videos at different times that may show the same Copy and Read Aloud mismatch. Those recordings remain private. The findings here rest on the published recording alone. The six others are not counted as confirmed repetitions.
+
 ## What the recording shows
 
 The frame pairs below show the start of each watch reply and the corresponding paste later in the sequence. The app was filmed with a second device. Times are elapsed minutes and seconds.
