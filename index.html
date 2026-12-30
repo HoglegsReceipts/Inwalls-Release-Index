@@ -148,7 +148,7 @@ function update(now=Date.now()){
  if(i===next)row.className='next'
  function add(tag,txt){const node=document.createElement(tag);node.textContent=txt;row.append(node);return node}
  add('span',pad(i+1));add('time',fmt(item.at,{month:'short',day:'numeric'})).dateTime=item.at;add('div',item.title)
- if(item.url && /^https:\/\/github\.com\//.test(item.url))add('a','Open repo ↗').href=item.url
+ if(item.url && /^https:\/\/github\.com\//.test(item.url))add('a',item.url.includes('/tree/main/cases/')?'Read case ↗':'Open repo ↗').href=item.url
  else add('em',i===next?'Up next':Date.parse(item.at)<=now?'Link pending':'Planned')
  el('rows').append(row)
  })
@@ -157,4 +157,17 @@ function update(now=Date.now()){
  ;[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach((n,i)=>digits[i].textContent=pad(n))}
 }
 update();setInterval(()=>update(),1000);document.addEventListener('visibilitychange',()=>update())
+// When a countdown ends, look for the published link without requiring a manual reload.
+async function checkLinks(){
+ if(location.protocol!=='https:')return
+ if(!releases.some(r=>!r.url && Date.now()>=Date.parse(r.at) && Date.now()-Date.parse(r.at)<3600000))return
+ try{
+  const response=await fetch(location.href,{cache:'no-store'})
+  if(!response.ok)return
+  const doc=new DOMParser().parseFromString(await response.text(),'text/html')
+  const incoming=JSON.parse(doc.querySelector('#schedule').textContent)
+  if(JSON.stringify(incoming)!==JSON.stringify(releases))location.reload()
+ }catch{}
+}
+setInterval(checkLinks,60000)
 </script></html>

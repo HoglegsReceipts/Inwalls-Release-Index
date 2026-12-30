@@ -10,7 +10,7 @@ Planned for January 07, 2027 at 10:00 AM CST. Calendar count as of Dec 30 Centra
 
 **[Open the live countdown and release index](https://hoglegsreceipts.github.io/Inwalls-Release-Index/)**
 
-| Central time | Investigation | Repository |
+| Central time | Investigation | Release link |
 |---|---|---|
 | Jan 07 · 10:00 CST | The Bug That Explains Itself | Planned |
 | Jan 14 · 10:00 CST | Observed Behavioral Inconsistencies in Consumer LLM Interaction | Planned |

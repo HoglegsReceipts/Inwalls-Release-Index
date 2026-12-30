@@ -24,11 +24,12 @@ if next_event:
     lines.extend([f'## {label} · {title}', '', f'Planned for {date:%B %d, %Y at %I:%M %p %Z}. Calendar count as of {now:%b %d} Central.', ''])
 else:
     lines.extend(['## Season archive', ''])
-lines.extend([f'**[Open the live countdown and release index]({home})**', '', '| Central time | Investigation | Repository |','|---|---|---|'])
+lines.extend([f'**[Open the live countdown and release index]({home})**', '', '| Central time | Investigation | Release link |','|---|---|---|'])
 for date,title,url in events:
-    if url and not re.fullmatch(r'https://github.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?',url):
+    case_link = bool(re.fullmatch(r"https://github[.]com/HoglegsReceipts/Inwalls-Release-Index/tree/main/cases/[0-9]{3}", url))
+    if url and not case_link and not re.fullmatch(r'https://github.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?',url):
         raise ValueError('Use a GitHub repository link')
-    status = f'[View repository]({url})' if url else 'Link pending' if date<=now else 'Planned'
+    status = f'[Read case]({url})' if case_link else f'[View repository]({url})' if url else 'Link pending' if date<=now else 'Planned'
     lines.append(f'| {date:%b %d · %H:%M %Z} | {title} | {status} |')
 lines.extend(['','[Research toolkit](https://github.com/HoglegsReceipts/AI-Research-Toolkit) · [Welcome kit](https://github.com/HoglegsReceipts/AI-Newcomer-Welcome-Kit)', ''])
 # The live index is the single source for both notices.
