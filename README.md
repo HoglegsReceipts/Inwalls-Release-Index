@@ -1,2 +1,47 @@
-# Inwalls-Release-Index
-Inwalls Research • Season One release calendar, live countdown, publication standards and evidence review for independent studies of consumer AI.
+# Inwalls Research · Season One
+
+Steven Townley · Independent research on AI behavior and digital evidence
+
+Inwalls Research studies how consumer AI software behaves. Compare recordings, transcripts and reproducible observations with the claims in each report. Scheduled titles are working titles, not findings.
+
+## 8 calendar days to go · The Bug That Explains Itself
+
+Planned for January 07, 2027 at 10:00 AM CST. Calendar count as of Dec 30 Central.
+
+**[Open the live countdown and release index](https://hoglegsreceipts.github.io/Inwalls-Release-Index/)**
+
+| Central time | Investigation | Repository |
+|---|---|---|
+| Jan 07 · 10:00 CST | The Bug That Explains Itself | Planned |
+| Jan 14 · 10:00 CST | Observed Behavioral Inconsistencies in Consumer LLM Interaction | Planned |
+| Jan 21 · 10:00 CST | When a Model Predicts the Future | Planned |
+| Jan 28 · 10:00 CST | Control Delimiters | Planned |
+| Feb 04 · 10:00 CST | Changing Transcript in Mid-Chat | Planned |
+| Feb 11 · 10:00 CST | XML and Sanitization Failure | Planned |
+| Feb 18 · 10:00 CST | Voice Mimicry | Planned |
+| Feb 25 · 10:00 CST | Two App Entries, One Orphaned Email | Planned |
+| Mar 04 · 10:00 CST | Account Boundary Failures | Planned |
+| Mar 11 · 10:00 CST | One-Click JavaScript Prompt Injection | Planned |
+| Mar 18 · 10:00 CDT | Season One — Evidence Retrospective | Planned |
+| Mar 25 · 10:00 CDT | The Model Constellation — Abstract | Planned |
+| Apr 01 · 10:00 CDT | Beyond the Orchard | Planned |
+
+[Research toolkit](https://github.com/HoglegsReceipts/AI-Research-Toolkit) · [Welcome kit](https://github.com/HoglegsReceipts/AI-Newcomer-Welcome-Kit)
+
+## What we publish and what we withhold
+
+We review each release against GitHub’s public rules. We identify the evidence behind each claim, label uncertainty and explain what readers cannot verify independently.
+
+We remove sensitive data from public copies, mark material redactions and withhold files we cannot responsibly share. If removing evidence would make a claim misleading, we narrow the claim or delay publication.
+
+Dates may change for verification, privacy, coordinated disclosure or unforeseen circumstances. The clock never publishes a report.
+
+To challenge a finding, identify the case, version and disputed claim. For sensitive concerns, request private follow-up without posting the evidence. We review specific objections, correct errors and record material changes.
+
+**[How we apply GitHub’s rules](PUBLICATION-POLICY.md)** · [Release review record](RELEASE-REVIEW.md)
+
+### Official GitHub sources
+
+[Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) · [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) · [Community Guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines) · [Doxxing and Invasion of Privacy](https://docs.github.com/en/site-policy/acceptable-use-policies/github-doxxing-and-invasion-of-privacy) · [Active Malware or Exploits](https://docs.github.com/en/site-policy/acceptable-use-policies/github-active-malware-or-exploits) · [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) · [Private Information Removal Policy](https://docs.github.com/en/site-policy/content-removal-policies/github-private-information-removal-policy) · [DMCA Takedown Policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy) · [Appeal and Reinstatement](https://docs.github.com/en/site-policy/acceptable-use-policies/github-appeal-and-reinstatement)
+
+[Report a concern](SECURITY.md)

@@ -1,0 +1,25 @@
+name: Refresh release calendar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12 6 * * *'
+    - cron: '5 15,16 * * 4'
+  push:
+    branches: [main]
+    paths: ['index.html', 'refresh.py']
+permissions:
+  contents: write
+concurrency: release-calendar
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 refresh.py
+      - name: Update README when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Refresh release calendar"
+          git push

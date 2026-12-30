@@ -1,0 +1,160 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Inwalls Research • Release index</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:0 5% 50px;background:#101615;color:#f3f5eb;font:16px system-ui}header,section,article,footer{display:flex;align-items:center;justify-content:space-between;gap:15px}header{padding:27px 0;border-bottom:1px solid #3a4943;font-weight:700}small,time,label,em{font:12px monospace;letter-spacing:.06em;text-transform:uppercase;color:#a5b8ae}b,a,em{color:#bafa87}main{padding:54px 0 38px}h1{font-size:clamp(32px,5vw,62px);letter-spacing:-.045em;line-height:1.04;margin:18px 0;max-width:820px}p{color:#c7d3ce}#clock{display:grid;grid-template-columns:repeat(4,1fr);gap:2%;margin-top:34px}#clock div{background:#1c2824;border-top:2px solid #bafa87;padding:15px 0;text-align:center}strong{display:block;color:#bafa87;font-size:clamp(29px,7vw,74px);font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:-.05em}article{display:grid;grid-template-columns:34px 80px 1fr auto;padding:19px 0;border-top:1px solid #394841}article.next{color:#bafa87}article span{color:#8da398;font:13px monospace}a{text-underline-offset:4px}footer{border-top:1px solid #394841;padding:28px 0;flex-wrap:wrap;font-size:14px}#clock[hidden]{display:none}h2{letter-spacing:-.03em} @media(max-width:620px){article{grid-template-columns:24px 60px 1fr;gap:7px}article em,article a{grid-column:3}small,time,label,em{font-size:10px}main{padding:36px 0 18px}}
+aside{margin:32px 0 0;padding:24px clamp(16px,4vw,32px);border-top:2px solid #bafa87;background:#192320;line-height:1.6;font-size:15px;overflow-wrap:anywhere}aside h2{margin:0;font-size:23px}aside p{max-width:80ch;margin:14px 0}aside nav{padding-top:14px;border-top:1px solid #394841;display:flex;flex-wrap:wrap;gap:8px 19px;font-size:14px}aside a{display:inline-block;max-width:100%}
+#mission{max-width:73ch;line-height:1.55;margin-top:26px}main{padding-top:20px}details{border-top:1px solid #394841}summary{cursor:pointer;padding:13px 0;color:#bafa87;font-weight:600}blockquote{margin:16px 0;border-left:2px solid #bafa87;padding-left:14px}aside h3{margin-bottom:0}aside nav{padding-bottom:18px}
+</style>
+<header><div><b>///</b> INWALLS RESEARCH</div><small>Season 01 · 2027</small></header>
+<p id="mission">Inwalls Research studies how consumer AI software behaves. Compare recordings, transcripts and reproducible observations with the claims in each report. Scheduled titles are working titles, not findings.</p>
+<main><em id=marker>Release calendar</em><h1 id=headline>Season One</h1><p id=dateLine></p><div id=clock role=timer aria-label="Time until next release"></div></main>
+<section><h2>Master index</h2><small>Jan 7 — Apr 1</small></section><div id=rows></div>
+<aside id="publication" aria-labelledby="policy-title">
+<h2 id="policy-title">What we publish and what we withhold</h2>
+<p>We review each release against GitHub’s public rules. We identify the evidence behind each claim, label uncertainty and explain what readers cannot verify independently.</p>
+<p>We remove sensitive data from public copies, mark material redactions and withhold files we cannot responsibly share. If removing evidence would make a claim misleading, we narrow the claim or delay publication.</p>
+<p>Dates may change for verification, privacy, coordinated disclosure or unforeseen circumstances. The clock never publishes a report.</p>
+<p>To challenge a finding, identify the case, version and disputed claim. For sensitive concerns, request private follow-up without posting the evidence. We review specific objections, correct errors and record material changes.</p>
+<details><summary>How we apply GitHub’s rules</summary>
+<p>Policy review · December 30, 2026 · Inwalls Research, version 1.0</p>
+<p>This is an independent reading of GitHub’s published policies. GitHub has not endorsed or preapproved these reports. The official text governs. We recheck it for each release and record the review date. This summary does not certify future compliance.</p>
+<blockquote>“You are responsible for Your Content and any harm resulting from it.” — GitHub Terms of Service, D.1</blockquote>
+<h3>Rights to publish</h3>
+<p><b>GitHub · Terms of Service §§ C, D.1–5</b><br>Publishers bear responsibility for their content and must have rights to share third-party material under the applicable licenses. Public repositories allow copying through GitHub features such as forks. GitHub can remove violating material.</p>
+<p><b>Inwalls practice</b><br>Record the basis for sharing each file, excerpt and recording. Verify attribution and redistribution terms. For Beyond the Orchard, prefer original measurements and diagrams. Omit proprietary model files, app bundles and third-party audio unless sharing rights are established. Possession alone does not settle those rights.</p>
+<h3>Accuracy and fair criticism</h3>
+<p><b>GitHub · Acceptable Use Policies §§ 1–3, 11 · Community Guidelines</b><br>GitHub sets limits on unlawful, defamatory, deceptive and abusive conduct, including false affiliation. Community guidance encourages constructive disagreement.</p>
+<p><b>Inwalls practice</b><br>Describe the product version, date, observations, alternative explanations and limits. Critique behavior without targeting individuals. No invented endorsements, unsupported accusations or calls for harassment. For CASE-009 distinguish two paste comparisons from a third playback. The recording does not establish an internal cause.</p>
+<h3>Privacy and sensitive material</h3>
+<p><b>GitHub · Acceptable Use Policies §§ 3, 8 · Doxxing and Invasion of Privacy</b><br>GitHub prohibits privacy violations and misuse of personal information.</p>
+<p><b>Inwalls practice</b><br>Withhold private messages, account records, tokens, credentials, identifying faces and voices, locations and hidden metadata where sensitive. Review captions, thumbnails, archives and Git history before publishing. For account cases, use neutral labels and redact identifiers across every frame. Explain any loss of verifiability.</p>
+<h3>Security research</h3>
+<p><b>GitHub · Acceptable Use Policies § 5 · Active Malware or Exploits</b><br>GitHub recognizes legitimate dual-use research. It restricts support for active unlawful attacks and use of its infrastructure for disruption or unauthorized access. It can limit material during widespread abuse.</p>
+<p><b>Inwalls practice</b><br>Document defensive relevance and testing scope. Use inert excerpts and redacted outcomes. Exclude live payloads, access secrets and instructions that enable attacks. Describe specific risks and provide a working reporting route. GitHub recommends warnings and a contact method. These extra publication limits are Inwalls’ choices.</p>
+<h3>Research using GitHub data</h3>
+<p><b>GitHub · Acceptable Use Policies § 7</b><br>When relying on the research provision for information obtained from GitHub, use public, non-personal data and make resulting publications open access.</p>
+<p><b>Inwalls practice</b><br>Record whether GitHub itself supplied research data. If so, document sources, omit personal profiles and publish findings openly. Hosting an external study here alone does not make GitHub its data source.</p>
+<h3>Repository purpose and hosting</h3>
+<p><b>GitHub · Acceptable Use Policies §§ 4, 6, 9–10 · GitHub Pages limits</b><br>GitHub restricts spam and excessive use. Advertising must remain secondary and relevant. Pages limits commercial uses and sensitive transactions.</p>
+<p><b>Inwalls practice</b><br>Keep methods, evidence and corrections central. The clock helps readers navigate the research. No payment collection, credential forms, mass outreach, unrelated promotions or automated engagement.</p>
+</details><details><summary>Corrections, privacy and disputes</summary>
+<h3>Evidence or interpretation</h3><p>For a public correction, name the case and version, quote only a non-sensitive contested statement and explain the alternative evidence. We compare it with the record, invite a response where appropriate and document the outcome. A disagreement alone does not decide whether a finding stands.</p>
+<h3>Privacy or security</h3><p>Report only the public case name and request private contact if the details could cause harm. Do not paste secrets into issues. We prioritize limiting exposure and may temporarily withdraw affected material during review. GitHub’s own reporting routes remain available directly.</p>
+<h3>Copyright or platform action</h3><p>Identify the work and disputed use without distributing another copy. We check permissions and applicable licenses. Formal notices follow GitHub’s specific process. We record corrections or withdrawals without republishing the material at issue.</p>
+<p>Use the relevant repository’s SECURITY.md for contact instructions. For an index concern use the index repository’s Issues tab for non-sensitive reports only.</p></details>
+<details><summary>Official GitHub sources · reviewed December 30, 2026</summary><nav aria-label="Policy sources">
+<a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service">Terms of Service</a>
+<a href="https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies">Acceptable Use Policies</a>
+<a href="https://docs.github.com/en/site-policy/github-terms/github-community-guidelines">Community Guidelines</a>
+<a href="https://docs.github.com/en/site-policy/acceptable-use-policies/github-doxxing-and-invasion-of-privacy">Doxxing and Invasion of Privacy</a>
+<a href="https://docs.github.com/en/site-policy/acceptable-use-policies/github-active-malware-or-exploits">Active Malware or Exploits</a>
+<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">GitHub Pages limits</a>
+<a href="https://docs.github.com/en/site-policy/content-removal-policies/github-private-information-removal-policy">Private Information Removal Policy</a>
+<a href="https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy">DMCA Takedown Policy</a>
+<a href="https://docs.github.com/en/site-policy/acceptable-use-policies/github-appeal-and-reinstatement">Appeal and Reinstatement</a>
+</nav></details></aside>
+<footer><span>Steven Townley · Inwalls Research</span><a href="https://github.com/HoglegsReceipts/AI-Research-Toolkit">Research toolkit ↗</a><a href="https://github.com/HoglegsReceipts/AI-Newcomer-Welcome-Kit">Welcome kit ↗</a></footer>
+<noscript>Enable JavaScript for the live clock or consult the repository README for the schedule.</noscript>
+<script id="schedule" type="application/json">
+[
+  {
+    "at": "2027-01-07T16:00:00Z",
+    "title": "The Bug That Explains Itself",
+    "url": ""
+  },
+  {
+    "at": "2027-01-14T16:00:00Z",
+    "title": "Observed Behavioral Inconsistencies in Consumer LLM Interaction",
+    "url": ""
+  },
+  {
+    "at": "2027-01-21T16:00:00Z",
+    "title": "When a Model Predicts the Future",
+    "url": ""
+  },
+  {
+    "at": "2027-01-28T16:00:00Z",
+    "title": "Control Delimiters",
+    "url": ""
+  },
+  {
+    "at": "2027-02-04T16:00:00Z",
+    "title": "Changing Transcript in Mid-Chat",
+    "url": ""
+  },
+  {
+    "at": "2027-02-11T16:00:00Z",
+    "title": "XML and Sanitization Failure",
+    "url": ""
+  },
+  {
+    "at": "2027-02-18T16:00:00Z",
+    "title": "Voice Mimicry",
+    "url": ""
+  },
+  {
+    "at": "2027-02-25T16:00:00Z",
+    "title": "Two App Entries, One Orphaned Email",
+    "url": ""
+  },
+  {
+    "at": "2027-03-04T16:00:00Z",
+    "title": "Account Boundary Failures",
+    "url": ""
+  },
+  {
+    "at": "2027-03-11T16:00:00Z",
+    "title": "One-Click JavaScript Prompt Injection",
+    "url": ""
+  },
+  {
+    "at": "2027-03-18T15:00:00Z",
+    "title": "Season One — Evidence Retrospective",
+    "url": ""
+  },
+  {
+    "at": "2027-03-25T15:00:00Z",
+    "title": "The Model Constellation — Abstract",
+    "url": ""
+  },
+  {
+    "at": "2027-04-01T15:00:00Z",
+    "title": "Beyond the Orchard",
+    "url": ""
+  }
+]
+</script>
+<script>
+const releases=JSON.parse(document.querySelector('#schedule').textContent).sort((a,b)=>Date.parse(a.at)-Date.parse(b.at))
+const el=id=>document.getElementById(id)
+const fmt=(at,opts)=>new Date(at).toLocaleString('en-US',{timeZone:'America/Chicago',...opts})
+const pad=n=>String(n).padStart(2,'0')
+const digits=['Days','Hours','Minutes','Seconds'].map(unit=>{
+ const box=document.createElement('div'),value=document.createElement('strong'),label=document.createElement('small')
+ label.textContent=unit;box.append(value,label);el('clock').append(box);return value
+})
+let previous=-2
+function update(now=Date.now()){
+ const next=releases.findIndex(r=>Date.parse(r.at)>now && !r.url)
+ const r=releases[next]
+ if(next!==previous){
+ previous=next;el('clock').hidden=!r
+ el('marker').textContent=r?'Next planned release  /  '+pad(next+1):'Season One'
+ el('headline').textContent=r?r.title:'Release archive'
+ el('dateLine').textContent=r?fmt(r.at,{weekday:'long',month:'long',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'})+' · '+new Date(r.at).toLocaleString([],{hour:'numeric',minute:'2-digit',month:'short',day:'numeric'})+' your time':'No future dates announced.'
+ el('rows').replaceChildren()
+ releases.forEach((item,i)=>{
+ const row=document.createElement('article')
+ if(i===next)row.className='next'
+ function add(tag,txt){const node=document.createElement(tag);node.textContent=txt;row.append(node);return node}
+ add('span',pad(i+1));add('time',fmt(item.at,{month:'short',day:'numeric'})).dateTime=item.at;add('div',item.title)
+ if(item.url && /^https:\/\/github\.com\//.test(item.url))add('a','Open repo ↗').href=item.url
+ else add('em',i===next?'Up next':Date.parse(item.at)<=now?'Link pending':'Planned')
+ el('rows').append(row)
+ })
+ }
+ if(r){const s=Math.ceil((Date.parse(r.at)-now)/1000)
+ ;[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach((n,i)=>digits[i].textContent=pad(n))}
+}
+update();setInterval(()=>update(),1000);document.addEventListener('visibilitychange',()=>update())
+</script></html>
