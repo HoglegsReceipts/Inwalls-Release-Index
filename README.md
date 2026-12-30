@@ -1,5 +1,7 @@
 # Inwalls Research · Season One
 
+**Human-Led. AI-Assisted. Evidence-Driven.**
+
 Steven Townley · Independent research on AI behavior and digital evidence
 
 Inwalls Research studies how consumer AI software behaves. Compare recordings, transcripts and reproducible observations with the claims in each report. Scheduled titles are working titles, not findings.
@@ -9,6 +11,21 @@ Inwalls Research studies how consumer AI software behaves. Compare recordings, t
 Planned for January 07, 2027 at 10:00 AM CST. Calendar count as of Dec 30 Central.
 
 **[Open the live countdown and release index](https://hoglegsreceipts.github.io/Inwalls-Release-Index/)**
+
+### Acknowledgment of AI Collaboration
+
+Inwalls Research openly embraces artificial intelligence as a collaborative research tool.
+
+AI systems have contributed to research organization, technical analysis, software development, evidence presentation, documentation, and the exploration of alternative explanations.
+
+Their contributions are intentionally acknowledged. The same technology being evaluated throughout this research has also helped make portions of this work possible.
+
+All research conclusions, publication decisions, and responsibility for the accuracy of published findings remain with the human researcher.
+
+We believe that transparency about AI-assisted research strengthens accountability, encourages reproducibility, and demonstrates the constructive potential of human–AI collaboration.
+
+**Principal Researcher:** Steven Townley  
+**AI Research Assistance:** ChatGPT by OpenAI, with additional systems credited where applicable.
 
 | Central time | Investigation | Release link |
 |---|---|---|
@@ -45,3 +62,9 @@ To challenge a finding, identify the case, version and disputed claim. For sensi
 [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) · [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) · [Community Guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines) · [Doxxing and Invasion of Privacy](https://docs.github.com/en/site-policy/acceptable-use-policies/github-doxxing-and-invasion-of-privacy) · [Active Malware or Exploits](https://docs.github.com/en/site-policy/acceptable-use-policies/github-active-malware-or-exploits) · [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) · [Private Information Removal Policy](https://docs.github.com/en/site-policy/content-removal-policies/github-private-information-removal-policy) · [DMCA Takedown Policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy) · [Appeal and Reinstatement](https://docs.github.com/en/site-policy/acceptable-use-policies/github-appeal-and-reinstatement)
 
 [Report a concern](SECURITY.md)
+
+---
+
+> “Some of the tools that helped us discover the limitations of artificial intelligence also helped us discover the extent of our own potential.”
+>
+> — Inwalls Research

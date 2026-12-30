@@ -17,6 +17,7 @@ events = sorted((dt.datetime.fromisoformat(r['at'].replace('Z','+00:00')).astime
 next_event = next((e for e in events if e[0] > now and not e[2]), None)
 lines = ['# Inwalls Research · Season One', '', 'Steven Townley · Independent research on AI behavior and digital evidence', '']
 lines.extend([re.search(r'<p id="mission">(.*?)</p>', site).group(1), ''])
+lines[2:2] = ["**Human-Led. AI-Assisted. Evidence-Driven.**", '']
 if next_event:
     date,title,_ = next_event
     days = (date.date()-now.date()).days
@@ -25,6 +26,7 @@ if next_event:
 else:
     lines.extend(['## Season archive', ''])
 lines.extend([f'**[Open the live countdown and release index]({home})**', '', '| Central time | Investigation | Release link |','|---|---|---|'])
+lines[-2:-2] = ["### Acknowledgment of AI Collaboration","","Inwalls Research openly embraces artificial intelligence as a collaborative research tool.","","AI systems have contributed to research organization, technical analysis, software development, evidence presentation, documentation, and the exploration of alternative explanations.","","Their contributions are intentionally acknowledged. The same technology being evaluated throughout this research has also helped make portions of this work possible.","","All research conclusions, publication decisions, and responsibility for the accuracy of published findings remain with the human researcher.","","We believe that transparency about AI-assisted research strengthens accountability, encourages reproducibility, and demonstrates the constructive potential of human–AI collaboration.","","**Principal Researcher:** Steven Townley  ","**AI Research Assistance:** ChatGPT by OpenAI, with additional systems credited where applicable.",""]
 for date,title,url in events:
     case_link = bool(re.fullmatch(r"https://github[.]com/HoglegsReceipts/Inwalls-Release-Index/tree/main/cases/[0-9]{3}", url))
     if url and not case_link and not re.fullmatch(r'https://github.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?',url):
@@ -44,4 +46,5 @@ for paragraph in paragraphs:
     lines.extend([paragraph, ''])
 lines.extend(['**[How we apply GitHub’s rules](PUBLICATION-POLICY.md)** · [Release review record](RELEASE-REVIEW.md)', '', '### Official GitHub sources', ''])
 lines.extend([' · '.join(f'[{name}]({url})' for url, name in links), '', '[Report a concern](SECURITY.md)', ''])
+lines.extend(["---","","> “Some of the tools that helped us discover the limitations of artificial intelligence also helped us discover the extent of our own potential.”",">","> — Inwalls Research",""])
 Path('README.md').write_text('\n'.join(lines))
