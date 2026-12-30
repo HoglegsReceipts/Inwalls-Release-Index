@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Bug That Explains Itself · Case 001 · Inwalls Research</title>
+<style>
+*{box-sizing:border-box}body{background:#101615;color:#f3f5eb;font:17px/1.55 system-ui;margin:auto;max-width:1040px;padding:0 5% 40px}a{color:#bafa87;text-underline-offset:4px}header{padding:23px 0;border-bottom:1px solid #40534b;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}header,small{font:13px monospace;letter-spacing:.06em;text-transform:uppercase}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,40%);align-items:start;gap:6%;padding-top:36px}h1{font-size:clamp(34px,5vw,60px);line-height:1.02;letter-spacing:-.045em;margin:18px 0}p{color:#c7d3ce}video{display:block;width:100%;max-height:74vh;background:#071522;aspect-ratio:552/1120;margin:auto}button{padding:12px 16px;font:inherit;font-weight:bold;border:none;color:#101615;background:#bafa87;border-radius:5px;cursor:pointer}button:disabled{opacity:.8}#status{font-size:14px}small{color:#bafa87}li{padding:6px 0}ul{padding-left:18px}figure{margin:0}figcaption{font-size:14px;color:#bcd1c9;margin-top:10px}
+@media(max-width:710px){main{display:flex;flex-direction:column;gap:22px;padding-top:22px}figure{width:100%;order:2}section{display:contents}.intro{order:1}.notes{order:3}video{width:auto;max-width:100%;height:70vh}}
+</style>
+<header><a href="../../">Inwalls Research</a><a href="https://github.com/HoglegsReceipts/Inwalls-Release-Index/tree/main/cases/001">Read Case 001 ↗</a></header>
+<main>
+<section><div class="intro">
+<small>Case 001 · Grok for iOS</small>
+<h1>The Bug That Explains Itself</h1>
+<p>Watch the reply on screen, listen to Read Aloud, then compare both with the words pasted into Notes.</p>
+<button id="load" type="button">Load video · 41.3 MB</button>
+<p id="status" role="status">The player checks the video’s SHA-256 before playback.</p>
+<a hidden id="download" download="Inwalls-001-Full-Frame.mp4">Download verified MP4</a>
+<noscript>Enable JavaScript for playback or follow the offline instructions in the report.</noscript>
+</div><div class="notes">
+<h2>What to watch for</h2>
+<ul><li><b>00:10</b> · Speech discusses a previously reported bug. Check the first paste at 00:29.</li>
+<li><b>00:51</b> · Speech describes Copy and Read Aloud returning the wrong message. Compare the second paste at 01:06.</li>
+<li><b>01:21</b> · The first opening plays again. There is no third paste.</li></ul>
+<a href="SHA256SUMS.txt">Public file checksums</a> · <a href="captions.vtt">Read captions</a></div></section>
+<figure><video controls playsinline preload="none" aria-label="Redacted recording of Grok and Notes"><track kind="captions" srclang="en" label="English" src="captions.vtt"></video><figcaption>Steven Townley · 90.10 seconds · Full camera frame with privacy blurs and continuous audio. The app’s statements about bounty eligibility are unverified.</figcaption></figure>
+</main>
+<script>
+const button=document.querySelector('#load'),message=document.querySelector('#status'),video=document.querySelector('video'),download=document.querySelector('#download');
+button.onclick=async()=>{
+ button.disabled=true;
+ try{
+ const parts=Array(14);let next=0,count=0;
+ message.textContent='Loading video…';
+ async function worker(){
+ while(next<parts.length){
+ const i=next++,response=await fetch('media/part'+String(i).padStart(2,'0'));
+ if(!response.ok)throw Error('A video part was unavailable.');
+ parts[i]=await response.arrayBuffer();
+ message.textContent='Loaded '+(++count)+' of '+parts.length+' parts.';
+ }}
+ await Promise.all([worker(),worker(),worker()]);
+ const file=new Blob(parts,{type:'video/mp4'});
+ const digest=await crypto.subtle.digest('SHA-256',await file.arrayBuffer());
+ const hash=Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('');
+ if(hash!=='057ec043d013a9a73acbf092980e04a2332e39798ff963e7c3b80716dcad0a52')throw Error('Video verification failed.');
+ video.src=download.href=URL.createObjectURL(file);download.hidden=false;button.hidden=true;
+ message.textContent='SHA-256 verified. Press play below or download the MP4.';
+ video.load();video.focus();
+ }catch(e){message.textContent=e.message+' Retry or use the offline instructions in the report.';button.disabled=false}
+};
+</script></html>
