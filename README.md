@@ -12,9 +12,9 @@ Grok shows a watch reply while Read Aloud describes a message mismatch. What did
 
 **[Read the report](https://github.com/HoglegsReceipts/Inwalls-Release-Index/tree/main/cases/001)** · [Watch the redacted video · 1:30](https://hoglegsreceipts.github.io/Inwalls-Release-Index/cases/001/) · [Verify the files](cases/001/SHA256SUMS.txt)
 
-## Next release · 8 calendar days to go · Observed Behavioral Inconsistencies in Consumer LLM Interaction
+## Next release · 7 calendar days to go · Observed Behavioral Inconsistencies in Consumer LLM Interaction
 
-Planned for January 07, 2027 at 10:00 AM CST. Calendar count as of Dec 30 Central.
+Planned for January 07, 2027 at 10:00 AM CST. Calendar count as of Dec 31 Central.
 
 **[Open the live countdown and release index](https://hoglegsreceipts.github.io/Inwalls-Release-Index/)**
 
